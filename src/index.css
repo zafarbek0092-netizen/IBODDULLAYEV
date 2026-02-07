@@ -1,0 +1,53 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: 'Outfit', sans-serif;
+}
+
+body {
+  @apply bg-slate-50 text-slate-900 antialiased;
+  /* Medical Light Theme Background: Soft clean gradient */
+  background-image:
+    radial-gradient(at 0% 0%, hsla(180, 70%, 95%, 1) 0, transparent 50%),
+    radial-gradient(at 100% 0%, hsla(210, 80%, 96%, 1) 0, transparent 50%),
+    radial-gradient(at 100% 100%, hsla(160, 60%, 97%, 1) 0, transparent 50%);
+  background-attachment: fixed;
+  background-color: #f8fafc;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Glass panel for Light Theme */
+.glass-panel {
+  @apply bg-white/80 backdrop-blur-md border border-white/60 shadow-lg shadow-slate-200/50;
+}
+
+/* Input fields for Light Theme */
+.glass-input {
+  @apply bg-white border border-slate-200 text-slate-800 placeholder-slate-400 focus:border-teal-500 focus:ring-1 focus:ring-teal-500 transition-all rounded-xl shadow-sm;
+}
+
+/* Primary Button: Medical Teal/Blue Gradient */
+.btn-primary {
+  @apply bg-gradient-to-r from-teal-500 to-cyan-600 text-white font-bold shadow-lg shadow-teal-500/30 hover:shadow-teal-500/40 hover:scale-[1.01] active:scale-[0.99] transition-all duration-200 border-none;
+}
